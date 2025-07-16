@@ -1,0 +1,8 @@
+debug(f'{params_kw=}')
+image_path = realpath(params_kw.image_path)
+prompt = params_kw.prompt
+debug(f'{image_path=}, {prompt=}')
+d = await generate(image_path, prompt)
+debug(f'{image_path=}, {prompt=}, {d=}')
+return d
+

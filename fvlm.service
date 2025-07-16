@@ -1,0 +1,17 @@
+[Unit]
+Wants=systemd-networkd.service
+
+[Service]
+User=ymq
+Group=ymq
+Type=forking
+WorkingDirectory=/share/ymq/run/fvlm
+# ExecStart=/share/ymq/run/fvlm/fvlm.env/bin/python app/fastvlm.py -p 9994
+ExecStart=/share/ymq/run/fvlm/start.sh
+ExecStop=/share/ymq/run/fvlm/stop.sh
+StandardOutput=append:/var/log/fvlm/fvlm.log
+StandardError=append:/var/log/fvlm/fvlm.log
+SyslogIdentifier=fvlm
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,5 @@
+llava
+# git+https://github.com/apple/ml-fastvlm
+git+https://git.kaiyuancloud.cn/yumoqing/apppublic
+git+https://git.kaiyuancloud.cn/yumoqing/sqlor
+git+https://git.kaiyuancloud.cn/yumoqing/ahserver
