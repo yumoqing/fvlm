@@ -1,4 +1,3 @@
-debug('params_keys=%s' % sorted(params_kw.keys()))
 image_path = realpath(params_kw.image_path)
 prompt = params_kw.prompt
 debug(f'{image_path=}, {prompt=}')
